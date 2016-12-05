@@ -1,0 +1,1 @@
+Todo el tema de los routers y de la red wifi.
