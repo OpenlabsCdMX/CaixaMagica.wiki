@@ -1,5 +1,7 @@
 Esta história inicia en el 2015. El proyecto "Caixa Mágica da Participação Social Manifesto Aaron Swartz" inició su desarrollo colaborativo en el [LABICBR](http://innovacionciudadana.org/laboratorios/labicbr), la segunda edición del Laboratório de Inovacción Ciudadana de Ciudadania 2.0, proyecto de la Secretaría General Iberoamericana SEGIB. 
 
+![Caixa Magica Rio](http://ciudadania20.org/laboratorios/wp-content/uploads/2016/02/caixa.jpg)
+
 El equipo formado por colaboradores de distintos países de Iberoamerica - 
 
 Ana Karen Moreno	México
