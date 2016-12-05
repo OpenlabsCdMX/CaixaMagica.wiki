@@ -7,3 +7,5 @@ De todos modos, temos o caderno, temos nossos rascunhos, as fotos, a troca de me
 
 
 ![Cuaderno](http://c5.staticflickr.com/6/5547/31404329436_8f9fea9abb.jpg)
+![Nosotros ](https://c2.staticflickr.com/6/5536/31440965275_04aa5037ca_b.jpg)
+![Caderninho](https://c2.staticflickr.com/6/5732/31070907410_87a0378e58_b.jpg)
