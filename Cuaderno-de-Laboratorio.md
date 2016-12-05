@@ -6,4 +6,4 @@ De todos modos, temos o caderno, temos nossos rascunhos, as fotos, a troca de me
 
 Mas nosso caderno-wiki tentará dar conta de compartilhar o máximo dessa magia que só acontece no encontro. Nos resta é fazer um convite: venha também, experimentar a magia!
 
-![](<a data-flickr-embed="true"  href="https://www.flickr.com/photos/149728184@N02/31404329436/in/dateposted-public/" title="Caixa Mágica OpenLabsMX 2016"><img src="https://c5.staticflickr.com/6/5547/31404329436_8f9fea9abb_b.jpg" width="576" height="1024" alt="Caixa Mágica OpenLabsMX 2016"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>)
+![](https://www.flickr.com/photos/149728184@N02/31404329436/in/dateposted-public/)
