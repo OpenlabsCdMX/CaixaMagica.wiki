@@ -6,4 +6,4 @@ De todos modos, temos o caderno, temos nossos rascunhos, as fotos, a troca de me
 
 Mas nosso caderno-wiki tentará dar conta de compartilhar o máximo dessa magia que só acontece no encontro. Nos resta é fazer um convite: venha também, experimentar a magia!
 
-![](https://www.flickr.com/photos/149728184@N02/31404329436/in/dateposted-public/)
+![Cuaderno](http://c5.staticflickr.com/6/5547/31404329436_8f9fea9abb.jpg)
